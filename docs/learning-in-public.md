@@ -14,7 +14,7 @@ A public post is a **required deliverable** for Homework 1. Tag
 > - Attach the generated postcards, never the console.
 
 All figures below come from the real run `runs/real/20261205T031503Z/`.
-Only `<LINK>` is left to fill in.
+The post is ready to publish as written.
 
 ---
 
@@ -69,7 +69,7 @@ Only `<LINK>` is left to fill in.
 >
 > #DataTalksClub #Nebius #GenerativeAI #MLOps #Sana
 >
-> `<LINK>`
+> 🔗 https://github.com/VickyH-99/autumn-algonquin-ai-postcards
 
 ---
 

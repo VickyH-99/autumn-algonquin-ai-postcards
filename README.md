@@ -250,7 +250,7 @@ mkdir autumn-algonquin-workspace && cd autumn-algonquin-workspace
 git clone https://github.com/DataTalksClub/production-ai-agents-for-media-generation.git course-repo
 
 # this project
-git clone <this-repo-url> autumn-algonquin
+git clone https://github.com/VickyH-99/autumn-algonquin-ai-postcards.git autumn-algonquin
 ```
 
 If you keep the course clone somewhere else, point to it instead:
