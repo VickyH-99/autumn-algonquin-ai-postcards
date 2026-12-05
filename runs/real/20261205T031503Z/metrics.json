@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 146.5,
+  "ready_wait_s": 0.6150052999728359,
+  "load_s": null,
+  "latency_s": [
+    7.32331669999985,
+    2.948257600015495,
+    2.8205050000105985,
+    2.849381500040181,
+    2.7567059000139125,
+    3.0678273999947123,
+    2.8606595000019297,
+    2.9708847000147216,
+    2.966346799978055,
+    3.0298305000178516
+  ],
+  "billable_s": 180.96792819997063,
+  "billing_basis": "wall-clock: startup + ready_wait + generation",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+    "variant": "fp16",
+    "size": "1024x768",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": "illustration, painting, drawing, sketch, cartoon, anime, 3d render, cgi, oversaturated, neon colours, hdr halo, overprocessed, blurry, out of focus, motion blur, noisy, grainy, jpeg artifacts, low quality, distorted trees, deformed branches, melted rocks, impossible geometry, text, caption, watermark, signature, logo, border, frame, people, person, face, crowd, buildings, houses, cars, roads signs, power lines",
+    "style_anchor": "photorealistic landscape photograph, medium format film look, late afternoon golden hour side lighting, long soft shadows, deep depth of field with the whole scene in focus, crisp individual maple leaf detail, natural palette of crimson scarlet amber and gold against dark evergreen, clear still water with sharp reflections, high dynamic range but natural contrast, wide horizontal postcard composition, no people, no text",
+    "seed_base": 1000,
+    "num_assets": 10,
+    "gpu": "L40S",
+    "preemptible": true,
+    "price_per_hour_usd": 0.75,
+    "mode": "endpoint",
+    "simulated": false
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null
+  },
+  "assets": [
+    {
+      "file": "postcard-01-canoe-lake-dawn.png",
+      "bytes": 884393,
+      "sha256": "306050b858b9fafea85a4455ef15b3ee3e27676207090ba1d3c9cd52c6e8b230",
+      "index": 1,
+      "slug": "canoe-lake-dawn",
+      "scene": "Canoe Lake at first light, low mist lying flat on glassy water, a shoreline of scarlet sugar maples behind dark spruce",
+      "seed": 1001,
+      "latency_s": 7.32331669999985
+    },
+    {
+      "file": "postcard-02-barron-canyon.png",
+      "bytes": 1376069,
+      "sha256": "aaa10ae5b09562cad4e25e0fa5ecb18f6856ab362ce435d006031421c01b3a05",
+      "index": 2,
+      "slug": "barron-canyon",
+      "scene": "the sheer granite walls of Barron Canyon dropping to a narrow green river, stunted red maples clinging to the cliff rim",
+      "seed": 1002,
+      "latency_s": 2.948257600015495
+    },
+    {
+      "file": "postcard-03-beaver-pond.png",
+      "bytes": 1294105,
+      "sha256": "dd22223b9eb8cb4ddd58e3ca642a68f7c98508c996193f020a0b15ea8408b1f3",
+      "index": 3,
+      "slug": "beaver-pond",
+      "scene": "a still beaver pond with bleached dead standing trees, a crimson maple ridge reflected unbroken in the water",
+      "seed": 1003,
+      "latency_s": 2.8205050000105985
+    },
+    {
+      "file": "postcard-04-highway-60-corridor.png",
+      "bytes": 1413064,
+      "sha256": "c0f0f662ff0c26a98b58510d9900f5518174c97595195a67b6f0422caba81961",
+      "index": 4,
+      "slug": "highway-60-corridor",
+      "scene": "an empty winding park road running through a tunnel of overhanging orange and gold maple canopy, fallen leaves on the asphalt",
+      "seed": 1004,
+      "latency_s": 2.849381500040181
+    },
+    {
+      "file": "postcard-05-lake-of-two-rivers.png",
+      "bytes": 974529,
+      "sha256": "7c95fdb2b0f372b6fbe1966dad8917532919da1fac5641b9ffd67c82063c080f",
+      "index": 5,
+      "slug": "lake-of-two-rivers",
+      "scene": "a high lookout over Lake of Two Rivers, the whole shoreline ringed with red and amber hardwood forest, small islands in the distance",
+      "seed": 1005,
+      "latency_s": 2.7567059000139125
+    },
+    {
+      "file": "postcard-06-spruce-bog-boardwalk.png",
+      "bytes": 1350232,
+      "sha256": "558d45d0355c73c1c875f07c7e80a0c38685575bae002cef812b724292f72447",
+      "index": 6,
+      "slug": "spruce-bog-boardwalk",
+      "scene": "a weathered cedar boardwalk winding through a black spruce bog, rust coloured sphagnum moss and tamarack turning yellow, morning frost",
+      "seed": 1006,
+      "latency_s": 3.0678273999947123
+    },
+    {
+      "file": "postcard-07-centennial-ridges.png",
+      "bytes": 1081715,
+      "sha256": "81b34ae651ab834deb53b7d75718835811959dc6f0b6dc4fc79f0a88a738b4bd",
+      "index": 7,
+      "slug": "centennial-ridges",
+      "scene": "the view from Centennial Ridges, receding layers of forested hills in red gold and deep green fading to blue haze at the horizon",
+      "seed": 1007,
+      "latency_s": 2.8606595000019297
+    },
+    {
+      "file": "postcard-08-granite-shoreline.png",
+      "bytes": 1251740,
+      "sha256": "68c64b73601d91c9c2e4e612ab73f4b6b15e4f1f4ed5e3ee15e08247edf7e57d",
+      "index": 8,
+      "slug": "granite-shoreline",
+      "scene": "a pink granite shoreline with glacial boulders and a wind bent white pine, wet fallen maple leaves scattered across the smooth rock",
+      "seed": 1008,
+      "latency_s": 2.9708847000147216
+    },
+    {
+      "file": "postcard-09-birch-and-maple.png",
+      "bytes": 1406673,
+      "sha256": "591cd7a0c56c604c1da52ffd8b8043efde954950370d546710974995b7472d3f",
+      "index": 9,
+      "slug": "birch-and-maple",
+      "scene": "a dense mixed stand of white birch and sugar maple, pale vertical trunks against a glowing red and orange canopy, sunlight filtering through from behind",
+      "seed": 1009,
+      "latency_s": 2.966346799978055
+    },
+    {
+      "file": "postcard-10-ragged-falls.png",
+      "bytes": 1312782,
+      "sha256": "309e665d94ce625ce11cc5a44f144aee00ff8037dd17394bccb7c76dfd7d212f",
+      "index": 10,
+      "slug": "ragged-falls",
+      "scene": "Ragged Falls, whitewater stepping down dark wet rock ledges, overhanging maples in full red colour framing the gorge",
+      "seed": 1010,
+      "latency_s": 3.0298305000178516
+    }
+  ],
+  "status": "complete",
+  "cost": {
+    "marginal_compute_usd": 0.0006161046249993281,
+    "fixed_run_usd": 0.030648959437494343,
+    "projected_compute_usd_per_asset": {
+      "1": 0.03126506406249367,
+      "10": 0.0036810005687487623,
+      "100": 0.0009225942193742716,
+      "1000": 0.0006467535844368225
+    },
+    "breakeven_assets": 180,
+    "api_price_usd_per_image": 0.000786432,
+    "counts": [
+      1,
+      10,
+      100,
+      1000
+    ]
+  }
+}

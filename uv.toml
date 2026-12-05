@@ -1,0 +1,15 @@
+# Keep uv's download cache beside the project rather than in the default
+# per-user cache directory. Wheels can total hundreds of MB, and this project
+# deliberately keeps bulk inside its own directory.
+#
+# The virtual environment needs no setting here: `uv sync` always creates
+# .venv inside the project directory.
+cache-dir = ".uv-cache"
+
+# Use an interpreter already installed on the machine rather than downloading
+# a uv-managed Python. Python 3.12 or 3.13 satisfies requires-python.
+#
+# This only picks the *base* interpreter that .venv is built from. Creating a
+# venv never modifies that interpreter or its site-packages: every dependency
+# is installed into .venv, so the global environment stays untouched.
+python-preference = "only-system"

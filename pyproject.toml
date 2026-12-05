@@ -1,0 +1,37 @@
+[project]
+name = "autumn-algonquin"
+version = "0.1.0"
+description = "Autumn in Algonquin — 10 consistent photorealistic autumn postcards (DataTalksClub Module 1 homework)"
+readme = "README.md"
+# Matches the course repo's root pyproject.toml. Your system Python 3.13.15
+# already satisfies this, so uv does not need to download an interpreter.
+requires-python = ">=3.12,<3.14"
+
+dependencies = [
+    # Required by the course's models.py (frozen Pydantic ImageSpec).
+    "pydantic>=2,<3",
+    # Required by the course's share_card.py and image.image_comparison(),
+    # and used here to render the SIMULATED placeholder PNGs offline.
+    "pillow>=13,<15",
+]
+
+# Note what is deliberately ABSENT:
+#   - requests / certifi : the course's common.request() uses stdlib urllib.
+#   - torch / diffusers  : Sana runs on the Nebius GPU, not on this laptop.
+#                          Omitting them keeps .venv at ~100 MB, not ~8 GB.
+
+[project.optional-dependencies]
+notebooks = [
+    "jupyterlab>=4.4,<5",
+    "ipykernel>=6.29,<8",
+    # Required by the course's costs.py charting helpers.
+    "matplotlib>=3.9,<4",
+]
+dev = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/autumn_algonquin"]

@@ -1,0 +1,62 @@
+NOTICE — scope of the MIT licence, and third-party terms
+========================================================
+
+The MIT licence in LICENSE covers the ORIGINAL CODE in this repository
+(everything under src/, tests/, notebooks/ and docs/), Copyright (c) 2026
+Vicky Huang.
+
+It does NOT relicense the items below. Nothing here is legal advice; read the
+linked terms yourself before any use beyond personal study.
+
+
+1. Upstream course code — MIT
+-----------------------------
+This project imports helper modules from the DataTalksClub course repository:
+
+    https://github.com/DataTalksClub/production-ai-agents-for-media-generation
+    The MIT License (MIT), Copyright (c) 2026 Nebius and DataTalks.Club
+
+Those files are NOT redistributed here. The repository is cloned separately at
+build time (see README, "Reproducing") and imported read-only. Their copyright
+notice is reproduced above as attribution.
+
+
+2. Sana — the model that generated the images
+---------------------------------------------
+    Efficient-Large-Model/Sana_1600M_1024px_diffusers
+    revision ac0da2ff55fbe434795be0dce883042e4d49e2fc
+    https://huggingface.co/Efficient-Large-Model/Sana_1600M_1024px_diffusers
+
+Verified from the model card on 2026-12-05:
+
+  * Licence field: Apache License 2.0.
+
+  * The card adds, under "Additional Information", the Gemma Terms of Use and
+    the Gemma Prohibited Use Policy, scoped to the Gemma-2-2B-IT text encoder:
+        https://ai.google.dev/gemma/terms
+        https://ai.google.dev/gemma/prohibited_use_policy
+
+  * Under "Uses > Direct Use" the card states:
+        "The model is intended for research purposes only."
+    That sentence appears in the intended-use section rather than as a stated
+    licence condition, and the list that follows it explicitly includes
+    "Generation of artworks and use in design and other artistic processes"
+    and "Applications in educational or creative tools".
+
+  * The card says nothing about ownership or licensing of generated images,
+    and states no NOTICE or attribution requirement.
+
+NOT VERIFIED: the LICENSE file inside the model repository, and the two Gemma
+pages, were not read. Anyone intending COMMERCIAL use of these images, or of
+the model, should read all three first.
+
+The ten images in runs/real/ and the contact sheets in outputs/ are published
+here for education and portfolio purposes, consistent with the artistic and
+educational uses the model card lists. No model weights are redistributed.
+
+
+3. Generated content
+--------------------
+The images are machine-generated and depict no real people. Place names refer
+to real locations in Algonquin Provincial Park, Ontario; the images are
+interpretations, not photographs, and are not factual representations.

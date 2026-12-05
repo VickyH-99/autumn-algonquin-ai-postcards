@@ -1,0 +1,35 @@
+# --- Secrets: never commit. The Endpoint token is a live credential. ---
+.env
+.env.*
+!.env.example
+
+# --- Virtual environment (lives on D:, rebuilt with `uv sync`) ---
+.venv/
+venv/
+
+# --- Python noise ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# --- Run artifacts ---
+# runs/real/  IS the experimental evidence and is committed in full: the ten
+#             postcards, the untouched metrics.json, and the derived
+#             cost-analysis.json. This is the deliverable.
+#
+# runs/simulated/  is offline placeholder output from `--dry-run`. It is
+#             regenerable in one command, carries no evidential value, and
+#             every image is a watermarked stand-in. Not committed.
+runs/simulated/
+
+# --- uv's local download cache (kept on D: via uv.toml) ---
+.uv-cache/
+
+# --- Kept local, not published ---
+# Homework answers are withheld until the course's policy on publicly sharing
+# submitted answers is confirmed. The analysis they are based on is public in
+# README.md and runs/real/*/cost-analysis.json.
+docs/homework-answers.md

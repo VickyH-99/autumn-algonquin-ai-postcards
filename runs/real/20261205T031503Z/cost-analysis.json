@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "note": "Derived analysis. The raw evidence in metrics.json is unmodified.",
+  "source_metrics": "runs/real/20261205T031503Z/metrics.json",
+  "rates": {
+    "compute_usd_per_hour": 0.75,
+    "storage_usd_per_hour": 0.06,
+    "provisional": true,
+    "verify_against": "Nebius Billing -> Usage"
+  },
+  "client_measurements_as_recorded": {
+    "startup_s": 146.5,
+    "ready_wait_s": 0.6150052999728359,
+    "why_ready_wait_is_misleading": "The server was ready at 22:14:09.224; the client first polled /v1/models at 22:15:04.833, 55.609 s later. wait_ready() therefore returned on its first poll. 0.615 s is one HTTP round trip, not the model load, which took 49.244 s and had already finished.",
+    "fixed_s_implied_by_client": 147.115,
+    "fixed_s_from_server_log": 177.587,
+    "understated_by_s": 30.472
+  },
+  "timeline_from_server_log": {
+    "segments": [
+      {
+        "segment": "provision + container start",
+        "seconds": 120.941,
+        "kind": "fixed"
+      },
+      {
+        "segment": "container -> load start",
+        "seconds": 7.402,
+        "kind": "fixed"
+      },
+      {
+        "segment": "model load (server: 49.2 s)",
+        "seconds": 49.244,
+        "kind": "fixed"
+      },
+      {
+        "segment": "idle: ready but unused",
+        "seconds": 55.609,
+        "kind": "idle"
+      },
+      {
+        "segment": "generation (10 images)",
+        "seconds": 32.812,
+        "kind": "generation"
+      }
+    ],
+    "totals": {
+      "fixed": 177.587,
+      "idle": 55.609,
+      "generation": 32.812
+    },
+    "observed_total_s": 266.008
+  },
+  "median_latency_s": 2.957302199996775,
+  "projected_compute_cost": {
+    "marginal_compute_usd": 0.0006161046249993281,
+    "fixed_run_usd": 0.03699729166666667,
+    "projected_compute_usd_per_asset": {
+      "1": 0.037613396291666,
+      "10": 0.004315833791665995,
+      "100": 0.0009860775416659947,
+      "1000": 0.0006531019166659949
+    },
+    "breakeven_assets": 218,
+    "api_price_usd_per_image": 0.000786432
+  },
+  "estimated_observed_run_cost": {
+    "billed_window_s": 266.008,
+    "compute_usd": 0.05541833333333333,
+    "storage_usd": 0.004433466666666667,
+    "idle_s": 55.609,
+    "idle_compute_usd": 0.011585208333333335,
+    "generation_overhead_vs_10x_median_s": 3.239,
+    "total_usd": 0.0598518,
+    "is_estimate": true,
+    "basis": "server-log window x provisional rates; excludes post-run idle and the two failed attempts. Not a billed figure - see Billing -> Usage."
+  },
+  "excluded_from_the_model": {
+    "idle_before_first_request_s": 55.609,
+    "post_run_idle_until_stop_s": null,
+    "failed_attempts": [
+      {
+        "run_dir": "runs/real/20261204T205751Z",
+        "outcome": "no metrics.json, no images - aborted during model load (HF_TOKEN)",
+        "billed_s": null
+      },
+      {
+        "run_dir": "runs/real/20261204T210713Z",
+        "outcome": "no metrics.json, no images - aborted during model load (HF_TOKEN)",
+        "billed_s": null
+      }
+    ],
+    "note": "null = not measurable from local evidence; read Billing -> Usage."
+  }
+}
